@@ -1,0 +1,37 @@
+{
+  "api": {
+    "baseUrl": "https://www.okx.com/api/v5/market/history-candles",
+    "timeout": 30000,
+    "retryTimes": 3,
+    "retryDelay": 1000
+  },
+  "proxy": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 7897
+  },
+  "data": {
+    "outputDir": "./data/okx",
+    "progressFile": "./data/okx/progress.json",
+    "mergeData": true,
+    "mergeInterval": 86400000
+  },
+  "request": {
+    "limit": 300,
+    "delay": 100,
+    "maxConcurrent": 1
+  },
+  "log": {
+    "level": "info",
+    "file": "./logs/okx-fetcher.log"
+  },
+  "defaultInstruments": [
+    "BTC-USDT",
+    "ETH-USDT",
+    "SOL-USDT",
+    "BNB-USDT",
+    "DOGE-USDT",
+    "LINK-USDT"
+  ],
+  "defaultGranularities": ["1H", "1D"]
+}

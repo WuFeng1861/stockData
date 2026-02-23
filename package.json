@@ -5,7 +5,19 @@
   "main": "import_data.js",
   "scripts": {
     "setup": "node db_setup.js",
-    "import": "node import_data.js"
+    "import": "node import_data.js",
+    "okx": "node okxDataFetcher.js",
+    "okx:btc": "node okxDataFetcher.js -i BTC-USDT -g 1H",
+    "okx:eth": "node okxDataFetcher.js -i ETH-USDT -g 1H",
+    "okx:all": "node okxDataFetcher.js",
+    "okx:import": "node okxImportData.js",
+    "okx:import:dir": "node okxImportData.js -d ./data/okx",
+    "okx:import:btc": "node okxImportData.js -s BTC-USDT -t 1H",
+    "okx:import:eth": "node okxImportData.js -s ETH-USDT -t 1H",
+    "okx:stats": "node okxImportData.js --stats",
+    "sync": "node okxDataManager.js",
+    "sync:fetch": "node okxDataManager.js --fetch-only",
+    "sync:import": "node okxDataManager.js --import-only"
   },
   "dependencies": {
     "axios": "^1.11.0",
